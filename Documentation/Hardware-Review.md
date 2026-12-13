@@ -72,3 +72,9 @@ KiCad 9.0.2 reported 60 errors and zero unconnected items on an import of the su
 | Copper near the board edge | 5 | Ground tracks, C8 and J1 |
 
 - [ ] Compare the fabrication rules with the board manufacturer's limits. Run fresh Altium ERC and DRC, review waivers and record the results for the actual board revision.
+
+## HW-08 Seven-segment display alignment
+
+The builder reported that the seven-segment display sits in the wrong position for the existing enclosure. The required offset has yet to be measured.
+
+- [ ] Measure the horizontal and vertical offset between the display and the enclosure window. Adjust the display mounting position, then test-fit the closed enclosure and confirm that all digits are fully visible.
