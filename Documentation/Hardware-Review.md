@@ -22,11 +22,14 @@ The geometry appears consistent with the fixed-output DPAK pinout despite differ
 
 ## HW-02 Battery charge current limiting
 
-**Design evidence.** A note on the main schematic calls for two 12 Ω, 3 W resistors. The PCB net data shows IC3 feeding the battery connector through SD1 with no intervening series resistors.
+**Design evidence.** The [main schematic](images/main.svg) calls for two 12 Ω, 3 W resistors and a 0.7 A fuse for the charging current. The PCB connects IC3 through SD1 directly to the positive battery connector pad. F1 connects that pad to the `battery +` rail. Charging current from SD1 to the battery can bypass F1. The F1 label specifies only a 5 × 20 mm holder.
+
+**Earlier revisions.** Archived main sheet 131 mentions a 4.7 Ω, 5 W resistor and a 1 A fuse. These differ from the current notes. Neither set of values has been validated for the prototype. An earlier note in revision 23 about using a 12 V adapter appears reflected in J1, labeled 12 V / 2 A.
 
 **Prototype recollection.** The builder may have mounted resistance off-board near the battery to reduce heat on the PCB. The actual placement, quantity and wiring remain unconfirmed.
 
 - [ ] Check the battery assembly and harness. Document any external resistors, their ratings and connections, and verify charging current limits and heat dissipation for the actual battery and charger before charging.
+- [ ] Trace the complete charging path through the battery harness. Confirm whether a separate fuse protects this path and verify its location, rating and fault protection before charging. A fuse alone does not regulate charging current.
 
 ## HW-03 Grid and changeover indicators
 
@@ -78,3 +81,15 @@ KiCad 9.0.2 reported 60 errors and zero unconnected items on an import of the su
 The builder reported that the seven-segment display sits in the wrong position for the existing enclosure. The required offset has yet to be measured.
 
 - [ ] Measure the horizontal and vertical offset between the display and the enclosure window. Adjust the display mounting position, then test-fit the closed enclosure and confirm that all digits are fully visible.
+
+## HW-09 STM32 bypass capacitor placement
+
+The [main schematic](images/main.svg) calls for C8, C9 and C11 (100 nF each) to sit close to the corresponding STM32 supply pins. IC4 has three VDD pins (1, 24 and 48) and a separate VDDA pin (9) on the 3.3 V net.
+
+- [ ] Check the placement and supply and ground paths for each capacitor against the STM32F030C8T6 datasheet. Verify the analog supply decoupling at pin 9 separately.
+
+## HW-10 Switch debounce
+
+The main sheet labels the switch filters as the debounce circuit. Each uses 100 kΩ and 100 nF, giving a nominal 10 ms pull-up time constant. The label describes the circuit's purpose. No switch failure was recorded on the sheet.
+
+- [ ] Check SW1 (R16/C18), SW2 (R14/C16) and SW3 (R15/C17) for missed or repeated events on both press and release before deciding whether to add firmware filtering.
