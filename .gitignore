@@ -1,0 +1,23 @@
+# Altium local history, previews and generated outputs
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.PrjPcbStructure
+*.PrjPcbVariants.local
+*.SchDocPreview
+*.PcbDocPreview
+*.LOG
+*.drc
+MessageListReport.html
+Design Rule Check - *.html
+*.bak
+*.tmp
+*.lck
+
+# Local archives and excluded draft
+*.rar
+*.SchDoc.Zip
+*.PcbDoc.Zip
+*.PrjPcb.Zip
+draft.SchDoc
