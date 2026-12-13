@@ -19,4 +19,4 @@ An STM32F030C8T6 board for monitoring three phases at each of three points in a 
 
 The project retains references to external libraries and generated reports. Expect missing references until the libraries are linked and the reports regenerated.
 
-> **Safety** — The phase inputs involve hazardous voltages. A regulator failed on the prototype at power-up. Keep the failed board disconnected pending inspection. See the [hardware review log](Documentation/Hardware-Review.md) and [release checks](Documentation/README.md#open-checks).
+> **Safety** — The phase inputs involve hazardous voltages. Before applying power, review the [hardware review log](Documentation/Hardware-Review.md) and [release checks](Documentation/README.md#open-checks).

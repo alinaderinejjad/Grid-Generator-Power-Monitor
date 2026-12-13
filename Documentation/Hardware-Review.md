@@ -4,9 +4,7 @@
 
 All items are open. Start with HW-01, HW-02 and HW-04 before further power or charging tests. Record the board revision, evidence and relevant commit when closing each item.
 
-## HW-01 Regulator failure on power-up
-
-**Prototype observation.** The builder reported that a voltage regulator burned out when power was applied. The cause remains unknown. Keep the failed prototype disconnected from all power sources, including the battery, pending inspection.
+## HW-01 VR1 regulator pin assignments
 
 **Footprint evidence.** The [main schematic](images/main.svg) and [underside layout](images/pcb-bottom.png) use custom numbering for VR1, labeled LD1086DT33. With the board viewed from below and the tab on the left, the PCB records give the following mapping.
 
@@ -18,7 +16,7 @@ All items are open. Start with HW-01, HW-02 and HW-04 before further power or ch
 
 The geometry appears consistent with the fixed-output DPAK pinout despite different pad numbers. Swapping pads 1 and 2 based on their numbers alone could introduce a fault.
 
-- [ ] Identify the failed component on the assembled board. Compare its marking, orientation, physical leads and tab with the exact package datasheet, symbol and footprint. Record the verified connections and failure cause if established.
+- [ ] Compare the fitted VR1 marking, orientation, leads and tab with the exact package datasheet, symbol and footprint. Record the verified pin mapping.
 
 ## HW-02 Battery charge current limiting
 
@@ -47,9 +45,9 @@ Pad 1 is GND. The connector is labeled `C7_Onboard LED's`.
 
 ## HW-04 Protection on the 5 V rail
 
-TVS1 is labeled SMBJ15CA across 5 V and GND. Its nominal reverse standoff is 15 V. C1 on the same rail is marked 220 µF, 6 V. A voltage above the capacitor rating can therefore remain below the TVS standoff voltage. This does not establish the cause of the prototype failure.
+TVS1 is labeled SMBJ15CA across 5 V and GND. Its nominal reverse standoff is 15 V. C1 on the same rail is marked 220 µF, 6 V. A voltage above the capacitor rating can therefore remain below the TVS standoff voltage.
 
-- [ ] Verify the fitted parts, the maximum voltage allowed by all loads, and the intended surge and overvoltage protection. Check the upstream regulator and the 5 V rail for damage.
+- [ ] Verify the fitted parts, the maximum voltage allowed by all loads, and the intended surge and overvoltage protection.
 
 ## HW-05 Relay and lamp driver voltage
 

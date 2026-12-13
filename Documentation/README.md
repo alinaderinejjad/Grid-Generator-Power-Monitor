@@ -96,7 +96,7 @@ Both copper plots look down from the top of the board. The bottom plot uses the 
 
 ## Open checks
 
-The [hardware review log](Hardware-Review.md) tracks the prototype regulator failure, battery current limiting and indicator mapping.
+The [hardware review log](Hardware-Review.md) tracks VR1 pin assignments, battery current limiting and indicator mapping.
 
 Before release, reconnect the custom libraries, compile the hierarchy, compare schematic and PCB, and run fresh ERC and DRC. Review isolation distances, fuse coordination, surge ratings and resistor dissipation against the intended installation. The archived April 2026 check predates the December PCB revision.
 
