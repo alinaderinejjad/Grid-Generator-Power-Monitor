@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1575 -2568 915 258" width="2750" height="775">
+<title>Phase detector · schematic from phase_detection.SchDoc</title>
+<rect x="1575" y="-2568" width="915" height="258" fill="#ffffff"/>
+<g font-family="Arial, Liberation Sans, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="2285.0" y="-2419.09449" width="20.0" height="29.527549999999792" fill="#fff3cd" stroke="#67412b" stroke-width="0.8"/>
+<rect x="1722.12598" y="-2461.18113" width="11.811030000000073" height="35.43308999999999" fill="#fff3cd" stroke="#67412b" stroke-width="0.8"/>
+<rect x="1789.25196" y="-2474.0" width="15.748039999999946" height="9.0" fill="#fff3cd" stroke="#67412b" stroke-width="0.8"/>
+<rect x="1844.56691" y="-2473.93701" width="29.527559999999994" height="7.8740200000002005" fill="#fff3cd" stroke="#67412b" stroke-width="0.8"/>
+<rect x="1910.90548" y="-2473.93701" width="29.527559999999994" height="7.8740200000002005" fill="#fff3cd" stroke="#67412b" stroke-width="0.8"/>
+<rect x="2145.19681" y="-2457.87402" width="59.05515999999989" height="31.496080000000347" fill="#fff3cd" stroke="#67412b" stroke-width="0.8"/>
+<rect x="2381.06299" y="-2424.09447" width="7.8740200000002005" height="29.527559999999994" fill="#fff3cd" stroke="#67412b" stroke-width="0.8"/>
+<polyline points="2340.0000,-2433.6221 2340.0000,-2440.0000 2295.0000,-2440.0000 2295.0000,-2425.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2340.0000,-2440.0000 2385.0000,-2440.0000 2410.0000,-2440.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2340.0000,-2410.0000 2340.0000,-2370.0000 2315.0000,-2370.0000 2295.0000,-2370.0000 2295.0000,-2383.6614" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="1730.0000,-2480.0000 1680.0000,-2480.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="1730.0000,-2410.0000 1680.0000,-2410.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="1779.5669,-2470.0000 1780.0000,-2470.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="1779.5669,-2470.0000 1760.0000,-2470.0000 1760.0000,-2480.0000 1730.0000,-2480.0000 1730.0000,-2476.9292" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2315.0000,-2370.0000 2315.0000,-2350.0000 2215.0000,-2350.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="1838.6614,-2470.0000 1815.0000,-2470.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="1880.0000,-2470.0000 1905.0000,-2470.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2220.0000,-2450.0000 2220.5512,-2450.0000 2220.5512,-2451.8110 2255.0000,-2451.8110 2255.0000,-2485.0000 2410.0000,-2485.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2220.0000,-2438.1890 2220.5512,-2438.1890 2220.5512,-2440.0000 2295.0000,-2440.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2129.4488,-2438.1890 2110.0000,-2438.1890 2110.0000,-2410.0000 1730.0000,-2410.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2129.4488,-2450.0000 2110.0000,-2450.0000 2110.0000,-2470.0000 1946.3386,-2470.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2385.0000,-2430.0000 2385.0000,-2440.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2385.0000,-2355.0000 2385.0000,-2350.0000 2315.0000,-2350.0000" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2385.0000,-2385.0000 2385.0000,-2388.6614" stroke="#2360ad" stroke-width="1.05" fill="none"/>
+<polyline points="2332.1260,-2419.8425 2347.8740,-2419.8425" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="2332.1260,-2423.7795 2347.8740,-2423.7795" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="1722.1260,-2429.6851 1733.9370,-2429.6851 1733.9370,-2433.6221" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="1722.1260,-2429.6851 1722.1260,-2433.6221" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="1722.1260,-2453.3071 1722.1260,-2457.2441 1733.9370,-2457.2441 1733.9370,-2453.3071" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="1844.5669,-2466.0630 1852.4409,-2473.9370 1860.3149,-2466.0630 1868.1890,-2473.9370 1876.0630,-2466.0630" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="1910.9055,-2466.0630 1918.7795,-2473.9370 1926.6535,-2466.0630 1934.5275,-2473.9370 1942.4016,-2466.0630" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="2388.9370,-2394.5669 2381.0630,-2402.4409 2388.9370,-2410.3149 2381.0630,-2418.1890 2388.9370,-2426.0630" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="2390.0000,-2365.0000 2380.0000,-2365.0000" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="2380.0000,-2375.0000 2385.0000,-2365.0000 2390.0000,-2375.0000 2380.0000,-2375.0000" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="2390.0000,-2368.0000 2391.0000,-2367.0000 2396.0000,-2362.0000" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polyline points="2392.0000,-2373.0000 2393.0000,-2372.0000 2398.0000,-2367.0000" stroke="#15385a" stroke-width="0.77" fill="none"/>
+<polygon points="2396.0000,-2362.0000 2393.0000,-2363.0000 2395.0000,-2365.0000" stroke="#15385a" stroke-width="0.77" fill="#15385a"/>
+<polygon points="2398.0000,-2367.0000 2395.0000,-2368.0000 2397.0000,-2370.0000" stroke="#15385a" stroke-width="0.77" fill="#15385a"/>
+<polyline points="2295.0000,-2389.5669 2295.0000,-2383.6614" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2293.5000,-2386.6142) rotate(-90)" text-anchor="middle" font-size="4.6" font-weight="400" fill="#853625">1</text>
+<polyline points="2295.0000,-2419.0945 2295.0000,-2425.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2293.5000,-2422.0472) rotate(-90)" text-anchor="middle" font-size="4.6" font-weight="400" fill="#853625">2</text>
+<polyline points="2340.0000,-2423.7796 2340.0000,-2433.6221" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<polyline points="2340.0000,-2419.8425 2340.0000,-2410.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<polyline points="1730.0000,-2425.7480 1730.0000,-2410.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<polyline points="1730.0000,-2461.1811 1730.0000,-2476.9292" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<polyline points="1789.4094,-2470.0000 1779.5669,-2470.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(1784.4882,-2471.3000) rotate(0)" text-anchor="middle" font-size="5.95" font-weight="400" fill="#853625">1</text>
+<polyline points="1805.1575,-2470.0000 1815.0000,-2470.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(1810.0787,-2471.3000) rotate(0)" text-anchor="middle" font-size="5.95" font-weight="400" fill="#853625">2</text>
+<polyline points="1844.5669,-2470.0000 1838.6614,-2470.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(1841.6142,-2471.3000) rotate(0)" text-anchor="middle" font-size="4.6" font-weight="400" fill="#853625">1</text>
+<polyline points="1874.0945,-2470.0000 1880.0000,-2470.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(1877.0472,-2471.3000) rotate(0)" text-anchor="middle" font-size="4.6" font-weight="400" fill="#853625">2</text>
+<polyline points="1910.9055,-2470.0000 1905.0000,-2470.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(1907.9528,-2471.3000) rotate(0)" text-anchor="middle" font-size="4.6" font-weight="400" fill="#853625">1</text>
+<polyline points="1940.4331,-2470.0000 1946.3386,-2470.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(1943.3858,-2471.3000) rotate(0)" text-anchor="middle" font-size="4.6" font-weight="400" fill="#853625">2</text>
+<polyline points="2145.1968,-2450.0000 2129.4488,-2450.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2148.1968,-2448.0000) rotate(0)" text-anchor="start" font-size="6.4" font-weight="400" fill="#15385a">A1</text>
+<text transform="translate(2137.3228,-2451.3000) rotate(0)" text-anchor="middle" font-size="5.95" font-weight="400" fill="#853625">1</text>
+<polyline points="2145.1968,-2438.1890 2129.4488,-2438.1890" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2148.1968,-2436.1890) rotate(0)" text-anchor="start" font-size="6.4" font-weight="400" fill="#15385a">Cath1</text>
+<text transform="translate(2137.3228,-2439.4890) rotate(0)" text-anchor="middle" font-size="5.95" font-weight="400" fill="#853625">2</text>
+<polyline points="2204.2520,-2450.0000 2220.0000,-2450.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2201.2520,-2448.0000) rotate(0)" text-anchor="end" font-size="6.4" font-weight="400" fill="#15385a">Col1</text>
+<text transform="translate(2212.1260,-2451.3000) rotate(0)" text-anchor="middle" font-size="5.95" font-weight="400" fill="#853625">4</text>
+<polyline points="2204.2520,-2438.1890 2220.0000,-2438.1890" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2201.2520,-2436.1890) rotate(0)" text-anchor="end" font-size="6.4" font-weight="400" fill="#15385a">Em1</text>
+<text transform="translate(2212.1260,-2439.4890) rotate(0)" text-anchor="middle" font-size="5.95" font-weight="400" fill="#853625">3</text>
+<polyline points="2385.0000,-2394.5669 2385.0000,-2388.6614" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2383.5000,-2391.6142) rotate(-90)" text-anchor="middle" font-size="4.6" font-weight="400" fill="#853625">1</text>
+<polyline points="2385.0000,-2424.0945 2385.0000,-2430.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2383.5000,-2427.0472) rotate(-90)" text-anchor="middle" font-size="4.6" font-weight="400" fill="#853625">2</text>
+<polyline points="2385.0000,-2375.0000 2385.0000,-2385.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2383.5000,-2380.0000) rotate(-90)" text-anchor="middle" font-size="5.95" font-weight="400" fill="#853625">1</text>
+<polyline points="2385.0000,-2365.0000 2385.0000,-2355.0000" stroke="#132f4a" stroke-width="0.81" fill="none"/>
+<text transform="translate(2383.5000,-2360.0000) rotate(-90)" text-anchor="middle" font-size="5.95" font-weight="400" fill="#853625">2</text>
+<polyline points="1630.0000,-2480.0000 1634.0000,-2485.0000 1676.0000,-2485.0000 1680.0000,-2480.0000 1676.0000,-2475.0000 1634.0000,-2475.0000 1630.0000,-2480.0000" stroke="#67412b" stroke-width="0.7" fill="#fff3cd"/>
+<text transform="translate(1655.0000,-2477.5500) rotate(0)" text-anchor="middle" font-size="7.8" font-weight="600" fill="#15385a">Phase</text>
+<polyline points="1630.0000,-2410.0000 1634.0000,-2415.0000 1676.0000,-2415.0000 1680.0000,-2410.0000 1676.0000,-2405.0000 1634.0000,-2405.0000 1630.0000,-2410.0000" stroke="#67412b" stroke-width="0.7" fill="#fff3cd"/>
+<text transform="translate(1655.0000,-2407.5500) rotate(0)" text-anchor="middle" font-size="7.8" font-weight="600" fill="#15385a">Null</text>
+<polyline points="2410.0000,-2485.0000 2405.0000,-2489.0000 2405.0000,-2528.6058 2410.0000,-2532.6058 2415.0000,-2528.6058 2415.0000,-2489.0000 2410.0000,-2485.0000" stroke="#67412b" stroke-width="0.7" fill="#fff3cd"/>
+<text transform="translate(2412.4500,-2508.8029) rotate(-90)" text-anchor="middle" font-size="7.8" font-weight="600" fill="#15385a">3.3 volt</text>
+<polyline points="2410.0000,-2363.2628 2405.0000,-2367.2628 2405.0000,-2436.0000 2410.0000,-2440.0000 2415.0000,-2436.0000 2415.0000,-2367.2628 2410.0000,-2363.2628" stroke="#67412b" stroke-width="0.7" fill="#fff3cd"/>
+<text transform="translate(2412.4500,-2401.6314) rotate(-90)" text-anchor="middle" font-size="7.8" font-weight="600" fill="#15385a">detection signal</text>
+<polyline points="2215.0000,-2350.0000 2210.0000,-2354.0000 2210.0000,-2421.0000 2215.0000,-2425.0000 2220.0000,-2421.0000 2220.0000,-2354.0000 2215.0000,-2350.0000" stroke="#67412b" stroke-width="0.7" fill="#fff3cd"/>
+<text transform="translate(2217.4500,-2387.5000) rotate(-90)" text-anchor="middle" font-size="7.8" font-weight="600" fill="#15385a">GND</text>
+<circle cx="1730.0" cy="-2410.0" r="1.82" stroke="#2360ad" stroke-width="0" fill="#2360ad"/>
+<circle cx="1730.0" cy="-2480.0" r="1.82" stroke="#2360ad" stroke-width="0" fill="#2360ad"/>
+<circle cx="1779.56691" cy="-2470.0" r="1.82" stroke="#2360ad" stroke-width="0" fill="#2360ad"/>
+<circle cx="2295.0" cy="-2440.0" r="1.82" stroke="#2360ad" stroke-width="0" fill="#2360ad"/>
+<circle cx="2315.0" cy="-2350.0" r="1.82" stroke="#2360ad" stroke-width="0" fill="#2360ad"/>
+<circle cx="2315.0" cy="-2370.0" r="1.82" stroke="#2360ad" stroke-width="0" fill="#2360ad"/>
+<circle cx="2340.0" cy="-2440.0" r="1.82" stroke="#2360ad" stroke-width="0" fill="#2360ad"/>
+<circle cx="2385.0" cy="-2440.0" r="1.82" stroke="#2360ad" stroke-width="0" fill="#2360ad"/>
+<text transform="translate(1729.0000,-2437.5591) rotate(-90)" text-anchor="start" font-size="4.7700000000000005" font-weight="400" fill="#92502f">MOV</text>
+<text transform="translate(1794.2520,-2469.4500) rotate(0)" text-anchor="start" font-size="3.18" font-weight="400" fill="#92502f">Fuse</text>
+<text transform="translate(2306.5000,-2410.5445) rotate(0)" text-anchor="start" font-size="7.85" font-weight="600" fill="#132f4a">r20</text>
+<text transform="translate(2350.3740,-2416.2295) rotate(0)" text-anchor="start" font-size="7.85" font-weight="600" fill="#132f4a">C19</text>
+<text transform="translate(1736.4370,-2452.6311) rotate(0)" text-anchor="start" font-size="7.85" font-weight="600" fill="#132f4a">RV1</text>
+<text transform="translate(1789.2520,-2475.4500) rotate(0)" text-anchor="start" font-size="7.85" font-weight="600" fill="#132f4a">F2</text>
+<text transform="translate(1843.5669,-2476.3870) rotate(0)" text-anchor="start" font-size="7.85" font-weight="600" fill="#132f4a">r8</text>
+<text transform="translate(1909.9055,-2476.3870) rotate(0)" text-anchor="start" font-size="7.85" font-weight="600" fill="#132f4a">r9</text>
+<text transform="translate(2145.1968,-2459.3240) rotate(0)" text-anchor="start" font-size="7.85" font-weight="600" fill="#132f4a">OPT1</text>
+<text transform="translate(2389.0000,-2418.5130) rotate(0)" text-anchor="start" font-size="6.3" font-weight="600" fill="#132f4a">r19</text>
+<text transform="translate(2426.0000,-2367.4500) rotate(0)" text-anchor="start" font-size="7.85" font-weight="600" fill="#132f4a">LED1</text>
+<text transform="translate(2306.5000,-2400.5445) rotate(0)" text-anchor="start" font-size="7.95" font-weight="400" fill="#2f5166">523K</text>
+<text transform="translate(2350.3740,-2406.2295) rotate(0)" text-anchor="start" font-size="7.95" font-weight="400" fill="#2f5166">100nf</text>
+<text transform="translate(1736.4370,-2442.6311) rotate(0)" text-anchor="start" font-size="7.95" font-weight="400" fill="#2f5166">14D391K</text>
+<text transform="translate(1843.5669,-2456.5130) rotate(0)" text-anchor="start" font-size="7.95" font-weight="400" fill="#2f5166">78.7K</text>
+<text transform="translate(1909.9055,-2456.5130) rotate(0)" text-anchor="start" font-size="7.95" font-weight="400" fill="#2f5166">78.7K</text>
+<text transform="translate(2145.1968,-2417.8279) rotate(0)" text-anchor="start" font-size="7.95" font-weight="400" fill="#2f5166">LTV814S</text>
+<text transform="translate(2379.0000,-2390.0000) rotate(-90)" text-anchor="start" font-size="6.3" font-weight="400" fill="#2f5166">88.7 ohm</text>
+<text transform="translate(2426.0000,-2357.4500) rotate(0)" text-anchor="start" font-size="7" font-weight="400" fill="#2f5166">Red</text>
+<text transform="translate(2426.0000,-2347.4500) rotate(0)" text-anchor="start" font-size="7" font-weight="400" fill="#2f5166">SMD 1206</text>
+</g></svg>

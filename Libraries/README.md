@@ -1,0 +1,1 @@
+The custom Altium symbol and footprint libraries are pending review. The project still references external copies of `Schlib1.SchLib` and `PcbLib1.PcbLib`. Update those references when adding the libraries here.
